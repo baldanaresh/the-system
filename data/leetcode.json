@@ -1,8 +1,28 @@
 {
  "ok": true,
  "user": "Baldanaresh",
- "generated": 1795255598,
+ "generated": 1796377880,
  "submissions": [
+  {
+   "slug": "not-boring-movies",
+   "title": "Not Boring Movies",
+   "ts": 1796370469,
+   "accepted": true,
+   "difficulty": "easy",
+   "tags": [
+    "Database"
+   ]
+  },
+  {
+   "slug": "combine-two-tables",
+   "title": "Combine Two Tables",
+   "ts": 1796367037,
+   "accepted": true,
+   "difficulty": "easy",
+   "tags": [
+    "Database"
+   ]
+  },
   {
    "slug": "shortest-path-in-binary-matrix",
    "title": "Shortest Path in Binary Matrix",
