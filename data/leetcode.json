@@ -1,8 +1,50 @@
 {
  "ok": true,
  "user": "Baldanaresh",
- "generated": 1796377880,
+ "generated": 1798095279,
  "submissions": [
+  {
+   "slug": "reverse-integer",
+   "title": "Reverse Integer",
+   "ts": 1798092809,
+   "accepted": true,
+   "difficulty": "medium",
+   "tags": [
+    "Math"
+   ]
+  },
+  {
+   "slug": "reverse-integer",
+   "title": "Reverse Integer",
+   "ts": 1798091821,
+   "accepted": false,
+   "difficulty": "medium",
+   "tags": [
+    "Math"
+   ]
+  },
+  {
+   "slug": "subtract-the-product-and-sum-of-digits-of-an-integer",
+   "title": "Subtract the Product and Sum of Digits of an Integer",
+   "ts": 1798091201,
+   "accepted": true,
+   "difficulty": "easy",
+   "tags": [
+    "Math"
+   ]
+  },
+  {
+   "slug": "fizz-buzz",
+   "title": "Fizz Buzz",
+   "ts": 1798090506,
+   "accepted": true,
+   "difficulty": "easy",
+   "tags": [
+    "Math",
+    "String",
+    "Simulation"
+   ]
+  },
   {
    "slug": "not-boring-movies",
    "title": "Not Boring Movies",
