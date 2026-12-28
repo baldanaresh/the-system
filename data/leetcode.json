@@ -1,8 +1,80 @@
 {
  "ok": true,
  "user": "Baldanaresh",
- "generated": 1798452891,
+ "generated": 1798492507,
  "submissions": [
+  {
+   "slug": "greatest-common-divisor-of-strings",
+   "title": "Greatest Common Divisor of Strings",
+   "ts": 1798469452,
+   "accepted": true,
+   "difficulty": "easy",
+   "tags": [
+    "Math",
+    "String",
+    "Euclidean Algorithm",
+    "Greatest Common Divisor"
+   ]
+  },
+  {
+   "slug": "smallest-even-multiple",
+   "title": "Smallest Even Multiple",
+   "ts": 1798463362,
+   "accepted": true,
+   "difficulty": "easy",
+   "tags": [
+    "Math",
+    "Number Theory"
+   ]
+  },
+  {
+   "slug": "find-greatest-common-divisor-of-array",
+   "title": "Find Greatest Common Divisor of Array",
+   "ts": 1798463194,
+   "accepted": true,
+   "difficulty": "easy",
+   "tags": [
+    "Array",
+    "Math",
+    "Number Theory",
+    "Euclidean Algorithm",
+    "Greatest Common Divisor"
+   ]
+  },
+  {
+   "slug": "find-greatest-common-divisor-of-array",
+   "title": "Find Greatest Common Divisor of Array",
+   "ts": 1798463073,
+   "accepted": true,
+   "difficulty": "easy",
+   "tags": [
+    "Array",
+    "Math",
+    "Number Theory",
+    "Euclidean Algorithm",
+    "Greatest Common Divisor"
+   ]
+  },
+  {
+   "slug": "ugly-number",
+   "title": "Ugly Number",
+   "ts": 1798460752,
+   "accepted": true,
+   "difficulty": "easy",
+   "tags": [
+    "Math"
+   ]
+  },
+  {
+   "slug": "ugly-number",
+   "title": "Ugly Number",
+   "ts": 1798460696,
+   "accepted": false,
+   "difficulty": "easy",
+   "tags": [
+    "Math"
+   ]
+  },
   {
    "slug": "the-kth-factor-of-n",
    "title": "The kth Factor of n",
