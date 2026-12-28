@@ -1,8 +1,93 @@
 {
  "ok": true,
  "user": "Baldanaresh",
- "generated": 1798095279,
+ "generated": 1798452891,
  "submissions": [
+  {
+   "slug": "the-kth-factor-of-n",
+   "title": "The kth Factor of n",
+   "ts": 1798443830,
+   "accepted": true,
+   "difficulty": "medium",
+   "tags": [
+    "Math",
+    "Number Theory",
+    "Prime Factorization"
+   ]
+  },
+  {
+   "slug": "three-divisors",
+   "title": "Three Divisors",
+   "ts": 1798443334,
+   "accepted": true,
+   "difficulty": "easy",
+   "tags": [
+    "Math",
+    "Enumeration",
+    "Number Theory",
+    "Prime Factorization",
+    "Sieve Theory"
+   ]
+  },
+  {
+   "slug": "perfect-number",
+   "title": "Perfect Number",
+   "ts": 1798442998,
+   "accepted": true,
+   "difficulty": "easy",
+   "tags": [
+    "Math"
+   ]
+  },
+  {
+   "slug": "perfect-number",
+   "title": "Perfect Number",
+   "ts": 1798442968,
+   "accepted": true,
+   "difficulty": "easy",
+   "tags": [
+    "Math"
+   ]
+  },
+  {
+   "slug": "valid-perfect-square",
+   "title": "Valid Perfect Square",
+   "ts": 1798442366,
+   "accepted": true,
+   "difficulty": "easy",
+   "tags": [
+    "Math",
+    "Binary Search"
+   ]
+  },
+  {
+   "slug": "number-of-common-factors",
+   "title": "Number of Common Factors",
+   "ts": 1798441675,
+   "accepted": true,
+   "difficulty": "easy",
+   "tags": [
+    "Math",
+    "Enumeration",
+    "Number Theory",
+    "Euclidean Algorithm",
+    "Greatest Common Divisor"
+   ]
+  },
+  {
+   "slug": "number-of-common-factors",
+   "title": "Number of Common Factors",
+   "ts": 1798440775,
+   "accepted": false,
+   "difficulty": "easy",
+   "tags": [
+    "Math",
+    "Enumeration",
+    "Number Theory",
+    "Euclidean Algorithm",
+    "Greatest Common Divisor"
+   ]
+  },
   {
    "slug": "reverse-integer",
    "title": "Reverse Integer",
